@@ -5,10 +5,10 @@ export const botConfig = {
   // BOT PRESENCE (what users see under the bot name)
   // =========================
   // `status` options:
-  // - "online"    = green dot
-  // - "idle"      = yellow moon
-  // - "dnd"       = red do-not-disturb
-  // - "invisible" = appears offline
+  // - "Active"    = green dot
+  // - "Stalking"      = yellow moon
+  // - "Not Here"       = red do-not-disturb
+  // - "Ghost" = appears offline
   presence: {
     // Current online state shown on Discord.
     status: "online",
@@ -23,9 +23,8 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Custom Status", // required by Discord API, not shown in the client
-        state: "stalking",     // this is what people actually see
-        type: 4,               // Custom
+        name: "Faeling RP", // required by Discord API, not shown in the client
+        type: 2,               // Custom
       },
     ],
   },
@@ -93,7 +92,7 @@ export const botConfig = {
   embeds: {
     colors: {
       // Main brand colors.
-      primary: "#336699",
+      primary: "#b340d9",
       secondary: "#2F3136",
 
       // Standard status colors for success/error/warning/info messages.
