@@ -160,29 +160,29 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "coins",
+      name: "Flowers",
       // Plural display name.
-      namePlural: "coins",
+      namePlural: "Flowers",
       // Currency symbol shown in balances.
-      symbol: "$",
+      symbol: ":hyacinth:",
     },
 
     // Starting balance for new users.
-    startingBalance: 0,
+    startingBalance: 100,
 
     // Maximum bank amount before upgrades (if upgrades are used).
     baseBankCapacity: 100000,
 
     // Daily reward amount.
-    dailyAmount: 100,
+    dailyAmount: 250,
 
     // Work command random payout range.
     workMin: 10,
     workMax: 100,
 
     // Beg command random payout range.
-    begMin: 5,
-    begMax: 50,
+    begMin: 10,
+    begMax: 100,
 
     // Command cooldowns (milliseconds).
     cooldowns: {
